@@ -1,0 +1,67 @@
+[
+  
+
+
+
+
+  {
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 9.8,
+    "bowlingStyle": "Right-arm medium",
+    "battingStyle": "Right-hand bat",
+    "price": 1500000,
+    "img": "https://i.ibb.co.com/hRmx0sZ2/virat.webp"
+  },
+  {
+    "playerName": "Babar Azam",
+    "playerCountry": "Pakistan",
+    "playerType": "Batsman",
+    "rating": 9.5,
+    "bowlingStyle": "Right-arm offbreak",
+    "battingStyle": "Right-hand bat",
+    "price": 1400000,
+    "img": "  https://i.ibb.co.com/jP1fC94c/azam.webp"
+  },
+  {
+    "playerName": "Ben Stokes",
+    "playerCountry": "England",
+    "playerType": "All-rounder",
+    "rating": 9.3,
+    "bowlingStyle": "Left-arm fast-medium",
+    "battingStyle": "Left-hand bat",
+    "price": 1450000,
+    "img": "https://i.ibb.co.com/0yChC2S9/ben.webp"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 9.4,
+    "bowlingStyle": "Left-arm orthodox",
+    "battingStyle": "Left-hand bat",
+    "price": 1300000,
+    "img": "https://i.ibb.co.com/8n9H4Nq6/sakib.webp"
+  },
+  {
+    "playerName": "Jasprit Bumrah",
+    "playerCountry": "India",
+    "playerType": "Bowler",
+    "rating": 9.6,
+    "bowlingStyle": "Right-arm fast",
+    "battingStyle": "Right-hand bat",
+    "price": 1350000,
+    "img": "https://i.ibb.co.com/pBSjtKdj/vumra.webp"
+  },
+  {
+    "playerName": "Trent Boult",
+    "playerCountry": "New Zealand",
+    "playerType": "Bowler",
+    "rating": 9.2,
+    "bowlingStyle": "Left-arm fast-medium",
+    "battingStyle": "Right-hand bat",
+    "price": 1200000,
+    "img": "https://i.ibb.co.com/YBZzfHSS/bolt.webp"
+  }
+]
